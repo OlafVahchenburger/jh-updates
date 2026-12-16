@@ -1,3 +1,4 @@
 # jh-updates
 
-The latest version number, read by the game when it starts. No game files are kept here.
+Updates for a game, read by the game itself. `version.json` holds the latest version number. Everything in
+`manifests/` and `files/` is locked: only a copy of the game can open it.

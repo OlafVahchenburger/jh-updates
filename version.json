@@ -1,4 +1,9 @@
 {
-  "version": "1.0.5",
-  "note": "Ask Ran for the new file."
+  "version": "1.0.6",
+  "note": "Ask Ran for the new file.",
+  "content": {
+    "manifest": "manifests/1.0.6.bin",
+    "sha256": "9f3b978447896a33f6295cf83d06655e12f97058438a716d72194636944af7bb",
+    "shell": "1.0.6"
+  }
 }
