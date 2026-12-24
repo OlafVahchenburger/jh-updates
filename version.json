@@ -1,9 +1,9 @@
 {
-  "version": "1.0.7",
+  "version": "1.0.8",
   "note": "Ask Ran for the new file.",
   "content": {
-    "manifest": "manifests/1.0.7.bin",
-    "sha256": "27ac4e8a966b49e48cd32e2a51d479f91ffcc39ae0bf6a3c5e73af3bd6e07bd3",
+    "manifest": "manifests/1.0.8.bin",
+    "sha256": "76223ab5df9d74de160fd18c92a4a6f092080dbb539e3bf2673d72e9a2c13e3b",
     "shell": "1.0.6"
   }
 }
