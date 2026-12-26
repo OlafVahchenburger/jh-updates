@@ -1,13 +1,13 @@
 {
-  "version": "2.0.7",
+  "version": "2.0.8",
   "note": "Get the new version from Ran Games Studio.",
   "engine": "4.7.1",
   "shell": 2,
   "pack": {
-    "file": "packs/2.0.7.bin",
-    "size": 27491396,
-    "sha256": "fd7f202b62e49a8fedd5ba824a1b450da89c4c871a527cf8b2f17837bf8a326e",
-    "plain_size": 31744140,
-    "plain_sha256": "69c1ed0601290e6573ab1f6ac44110fe51f20ba0dc43dac59fa720533e38aa02"
+    "file": "packs/2.0.8.bin",
+    "size": 29262036,
+    "sha256": "ac4e63b1baefb77c9c282b788471439833f960111287bf97754961f303bd8b72",
+    "plain_size": 33497584,
+    "plain_sha256": "221d1eb624188f0705e336c1b6dd95438242cad014af39d2c94e6a77cbcb44cb"
   }
 }
